@@ -1,7 +1,7 @@
 ## Welcome to My GitHub! ![Profile Views](https://komarev.com/ghpvc/?username=AnnaH00k&color=blueviolet&style=flat-square)
 
 <p align="center">  
-   <img  src="https://github-readme-stats-omega-liart-55.vercel.app/api/top-langs/?username=AnnaH00k&layout=compact&theme=radical&langs_count=10&hide_border=true" />
+   <img  src="https://github-readme-stats-omega-liart-55.vercel.app/api/top-langs/?username=AnnaH00k&layout=compact&theme=radical&langs_count=20&hide_border=true" />
 </p>
 
 
